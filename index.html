@@ -224,7 +224,7 @@
   <nav class="menu" aria-label="Page menu">
     <span class="menu-label">Menu</span>
     <a href="#today" id="todayMenuLink">Today</a>
-    <a href="#week" class="week-link">Weeks 1 &amp; 2 — all fourteen days</a>
+    <a href="#week3" class="week-link">Weeks 1–3 — all twenty-one days</a>
     <a href="#other">Other sites</a>
   </nav>
 </div>
@@ -233,7 +233,7 @@
   <header class="top">
     <div class="dateline">
       <span id="todayDateline">Sunday, November 22, 2026</span><span class="dot" aria-hidden="true"></span>
-      <span>Weeks 1–2 · November 22 – December 5, 2026</span>
+      <span>Weeks 1–3 · November 22 – December 12, 2026</span>
     </div>
     <h1>Daily Devotionals for Women</h1>
     <p class="lede">Today's reading up top, and every previous day kept in the archive below so you can return to any of them.</p>
@@ -245,6 +245,13 @@
     <p>About 10–15 minutes to read and reflect</p>
   </div>
   <article class="today-card" id="todayCard" aria-label="Today's devotional"></article>
+
+  <!-- WEEK 3 ARCHIVE -->
+  <div class="section-head anchor" id="week3">
+    <h2>Week 3 — all seven days</h2>
+    <p>December 6–12, 2026 · Tap any day to open it in the reader</p>
+  </div>
+  <div class="grid" id="archiveGrid3" aria-live="polite"></div>
 
   <!-- WEEK 2 / ARCHIVE -->
   <div class="section-head anchor" id="week">
@@ -369,7 +376,7 @@
 
   <footer>
     <p>Daily Devotionals for Women — daily readings for women in their faith, their families, and their everyday lives.</p>
-    <p>Week 2 · November 29–December 5, 2026</p>
+    <p>Week 3 · December 6–12, 2026</p>
   </footer>
 </div>
 
@@ -579,7 +586,108 @@
     }
   ];
 
-  var ALL_DAYS = DAYS.concat(WEEK2_DAYS);
+  var WEEK3_DAYS = [
+    {
+      day: 15,
+      date: "Sunday, December 6, 2026",
+      iso: "2026-12-06",
+      shortDate: "Sun, Dec 6",
+      title: "The God who sees her",
+      ref: "Genesis 16:13",
+      verseKJV: "\u201CAnd she called the name of the Lord that spake unto her, Thou God seest me: for she said, Have I also here looked after him that seeth me?\u201D",
+      verseESV: "\u201CSo she called the name of the Lord who spoke to her, \u2018You are a God of seeing,\u2019 for she said, \u2018Truly here I have seen him who looks after me.\u2019\u201D",
+      verseNLT: "\u201CThereafter, Hagar used another name to refer to the Lord, who had spoken to her. She said, \u2018You are the God who sees me.\u2019 She also said, \u2018Have I truly seen the One who sees me?\u2019\u201D",
+      thought: "Hagar was alone in the wilderness when God found her. She was a servant, mistreated and running away, with no one to defend her and nowhere safe to go. It would have been easy for her to believe she was invisible \u2014 overlooked by people and forgotten by God. Instead, God spoke to her there, and she gave Him a name: the God who sees me.\n\nA woman can feel unseen in quieter ways. She does the work no one notices, carries burdens no one asks about, and wonders whether anyone sees what her days actually cost. This verse answers that ache directly. God sees her \u2014 not just her circumstances, but her. He saw Hagar in her lowest place, and He sees her in hers.\n\nBeing seen by God is more than being noticed. Hagar said He is the One who looks after her. The God who sees is also the God who cares, who speaks, and who stays. Today, she does not have to wonder whether she matters to Him. She is seen, and she is looked after.",
+      prayer: "Lord, thank you that you see me \u2014 all of me, even the parts no one else notices. When I feel overlooked or alone, remind me that you are the God who sees me and looks after me.",
+      action: "Take a quiet moment today to tell God honestly about one place where she feels unseen, and thank Him that He sees her there \u2014 then look for one other woman who may feel overlooked and let her know she is seen."
+    },
+    {
+      day: 16,
+      date: "Monday, December 7, 2026",
+      iso: "2026-12-07",
+      shortDate: "Mon, Dec 7",
+      title: "Hope that does not disappoint",
+      ref: "Romans 5:5",
+      verseKJV: "\u201CAnd hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us.\u201D",
+      verseESV: "\u201Cand hope does not put us to shame, because God's love has been poured into our hearts through the Holy Spirit who has been given to us.\u201D",
+      verseNLT: "\u201CAnd this hope will not lead to disappointment. For we know how dearly God loves us, because he has given us the Holy Spirit to fill our hearts with his love.\u201D",
+      thought: "Hope can feel risky. A woman hopes for healing, for restoration, for an answer \u2014 and she has been disappointed before, so she guards her heart and hopes a little less. This verse speaks to that guarded place: hope in God does not put her to shame. It will not lead to disappointment.\n\nThe reason is not that everything will turn out the way she planned. The reason is deeper. God's love has been poured into her heart through the Holy Spirit. Her hope rests not on circumstances she cannot control, but on a love she has already received. That is a foundation disappointment cannot wash away.\n\nSo she can hope again \u2014 fully, not halfway. Not because she knows how God will answer, but because she knows how dearly He loves her. The Holy Spirit in her heart is God's own assurance that her hope is safe with Him.",
+      prayer: "Lord, I have been afraid to hope because I do not want to be disappointed again. Thank you that hope in you does not put me to shame. Fill my heart with your love through your Holy Spirit, and teach me to hope with confidence.",
+      action: "Name one hope she has been holding back out of fear, and bring it to God in prayer today \u2014 choosing to trust His love with it instead of protecting herself from disappointment."
+    },
+    {
+      day: 17,
+      date: "Tuesday, December 8, 2026",
+      iso: "2026-12-08",
+      shortDate: "Tue, Dec 8",
+      title: "Clothed with compassion",
+      ref: "Colossians 3:12",
+      verseKJV: "\u201CPut on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering;\u201D",
+      verseESV: "\u201CPut on then, as God's chosen ones, holy and beloved, compassionate hearts, kindness, humility, meekness, and patience,\u201D",
+      verseNLT: "\u201CSince God chose you to be the holy people he loves, you must clothe yourselves with tenderhearted mercy, kindness, humility, gentleness, and patience.\u201D",
+      thought: "Paul pictures compassion as clothing \u2014 something a woman puts on each day, on purpose. Before she faces her family, her work, or the people who will test her patience, she chooses what she will wear in her heart: tenderhearted mercy, kindness, humility, gentleness, and patience.\n\nNotice the order. She does not put these on to earn God's love. She puts them on because she already has it \u2014 she is chosen, holy, and beloved. Compassion flows from identity, not from effort to prove herself. A woman who knows she is loved by God is free to be gentle with others, even when they are difficult.\n\nPutting on compassion is a daily decision, like getting dressed. Some mornings it will feel natural; other mornings it will be an act of obedience before it becomes a feeling. Either way, what she wears in her heart will shape every conversation she has today.",
+      prayer: "Lord, thank you that I am chosen, holy, and beloved. Help me clothe myself today with tenderhearted mercy, kindness, humility, gentleness, and patience \u2014 especially toward the people who are hardest for me to love.",
+      action: "Before her day gets busy, pause and consciously \u201Cput on\u201D one quality from this verse \u2014 kindness, humility, gentleness, or patience \u2014 and look for a specific moment today to wear it toward someone."
+    },
+    {
+      day: 18,
+      date: "Wednesday, December 9, 2026",
+      iso: "2026-12-09",
+      shortDate: "Wed, Dec 9",
+      title: "The Lord delights in her",
+      ref: "Zephaniah 3:17",
+      verseKJV: "\u201CThe Lord thy God in the midst of thee is mighty; he will save, he will rejoice over thee with joy; he will rest in his love, he will joy over thee with singing.\u201D",
+      verseESV: "\u201CThe Lord your God is in your midst, a mighty one who will save; he will rejoice over you with gladness; he will quiet you by his love; he will exult over you with loud singing.\u201D",
+      verseNLT: "\u201CFor the Lord your God is living among you. He is a mighty savior. He will take delight in you with gladness. With his love, he will calm all your fears. He will rejoice over you with joyful songs.\u201D",
+      thought: "This is one of the most tender verses in all of Scripture. God is not distant from her, and He is not merely tolerating her. He is in her midst \u2014 near, present, mighty to save. And He delights in her. He rejoices over her with gladness, the way a father rejoices over a beloved child.\n\nA woman may find this hard to believe. She knows her flaws, her failures, and the days she falls short, and she may assume God feels the same disappointment in her that she feels in herself. This verse says otherwise. His love quiets her fears rather than feeding them. His response to her is not a sigh \u2014 it is singing.\n\nShe does not have to earn that delight. It is who God is toward His people. Today, she can rest in it: the Lord is near, He is mighty to save, and He takes delight in her with gladness.",
+      prayer: "Lord, it is hard for me to believe that you delight in me, but your Word says you rejoice over me with gladness and singing. Quiet my fears with your love today, and help me rest in how you see me.",
+      action: "Read this verse out loud slowly today, putting her own name in place of \u201Cyou,\u201D and let it settle \u2014 then carry that quiet confidence into one situation where she usually feels anxious or inadequate."
+    },
+    {
+      day: 19,
+      date: "Thursday, December 10, 2026",
+      iso: "2026-12-10",
+      shortDate: "Thu, Dec 10",
+      title: "Choosing the good part",
+      ref: "Luke 10:39-42",
+      verseKJV: "\u201CAnd she had a sister called Mary, which also sat at Jesus' feet, and heard his word. But Martha was cumbered about much serving, and came to him, and said, Lord, dost thou not care that my sister hath left me to serve alone? bid her therefore that she help me. And Jesus answered and said unto her, Martha, Martha, thou art careful and troubled about many things: But one thing is needful: and Mary hath chosen that good part, which shall not be taken away from her.\u201D",
+      verseESV: "\u201CAnd she had a sister called Mary, who sat at the Lord's feet and listened to his teaching. But Martha was distracted with much serving. And she went up to him and said, \u2018Lord, do you not care that my sister has left me to serve alone? Tell her then to help me.\u2019 But the Lord answered her, \u2018Martha, Martha, you are anxious and troubled about many things, but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her.\u2019\u201D",
+      verseNLT: "\u201CHer sister, Mary, sat at the Lord's feet, listening to what he taught. But Martha was distracted by the big dinner she was preparing. She came to Jesus and said, \u2018Lord, doesn't it seem unfair to you that my sister just sits here while I do all the work? Tell her to come and help me.\u2019 But the Lord said to her, \u2018My dear Martha, you are worried and upset over all these details! There is only one thing worth being concerned about. Mary has discovered it, and it will not be taken away from her.\u2019\u201D",
+      thought: "Martha was not doing anything wrong by serving. Her problem was that the serving had taken over \u2014 she was distracted, anxious, and troubled about many things, even with Jesus in her own home. Mary, meanwhile, sat at His feet and listened. And Jesus called Mary's choice the good part.\n\nA woman knows Martha's world well. There is always more to do, and the doing can quietly crowd out the one thing that is necessary: being with Jesus and hearing His word. She can be busy for God and still miss being with God. This passage is His gentle correction \u2014 not a rebuke of her work, but an invitation to reorder it.\n\nThe good part will not be taken away from her. Tasks will always be there, and many of them will be forgotten. Time at Jesus' feet is the one thing that lasts. Today, she can choose it first, and let everything else take its proper place after.",
+      prayer: "Lord, I am often anxious and troubled about many things, and my serving distracts me from you. Help me choose the good part today \u2014 to sit at your feet, listen to your word, and let that come before everything else.",
+      action: "Set aside fifteen unhurried minutes today to sit with Scripture and prayer before tackling her list \u2014 choosing the good part first, and letting one lesser task wait."
+    },
+    {
+      day: 20,
+      date: "Friday, December 11, 2026",
+      iso: "2026-12-11",
+      shortDate: "Fri, Dec 11",
+      title: "Strong in the Lord",
+      ref: "Ephesians 6:10",
+      verseKJV: "\u201CFinally, my brethren, be strong in the Lord, and in the power of his might.\u201D",
+      verseESV: "\u201CFinally, be strong in the Lord and in the strength of his might.\u201D",
+      verseNLT: "\u201CA final word: Be strong in the Lord and in his mighty power.\u201D",
+      thought: "Paul does not tell her to be strong in herself. He tells her to be strong in the Lord \u2014 and in the strength of His might. That is a very different kind of strength. Hers runs out. His does not.\n\nA woman facing a hard season may measure the battle against her own resources and feel the gap: not enough energy, not enough wisdom, not enough courage. This verse redirects her measure. The question is not whether she is mighty enough for what she faces. The question is whether God is \u2014 and He is. His power is the supply she draws from.\n\nBeing strong in the Lord means staying close to the source: in His word, in prayer, in dependence on Him rather than on her own reserves. She does not have to manufacture strength she does not have. She has to lean on the strength that is already hers in Him.",
+      prayer: "Lord, I do not feel strong today, and I am tired of relying on my own strength. Teach me to be strong in you and in the power of your might. Be my strength for everything I face today.",
+      action: "Identify one challenge today where she feels weakest, and before facing it, pause to pray and consciously lean on God's strength instead of her own \u2014 then step into it trusting His might, not hers."
+    },
+    {
+      day: 21,
+      date: "Saturday, December 12, 2026",
+      iso: "2026-12-12",
+      shortDate: "Sat, Dec 12",
+      title: "Let your light shine",
+      ref: "Matthew 5:16",
+      verseKJV: "\u201CLet your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.\u201D",
+      verseESV: "\u201CIn the same way, let your light shine before others, so that they may see your good works and give glory to your Father who is in heaven.\u201D",
+      verseNLT: "\u201CIn the same way, let your good deeds shine out for all to see, so that everyone will praise your heavenly Father.\u201D",
+      thought: "Jesus does not ask her to create the light. She already has it \u2014 He called His followers the light of the world. Her part is simply to let it shine: not hidden, not dimmed, but visible in the ordinary places of her life through good works done in His name.\n\nA woman's light often shines in unremarkable moments \u2014 a kind word, a patient response, help offered without being asked, integrity when no one is watching. She may never know who noticed. But Jesus says people do see, and what they see points them beyond her to her Father in heaven.\n\nThat is the purpose of the shining: not her glory, but His. When her good deeds are done with a heart toward God, they become a quiet witness that draws praise to Him. This week began with the God who sees her; it ends with her light shining so that others see Him. Whatever next week holds, she can shine \u2014 because the light is His, and it is enough.",
+      prayer: "Lord, thank you for making me a light in this world. Help me let my light shine before others today through good works, so that the glory goes to you and not to me.",
+      action: "Do one deliberate good deed today for someone who cannot repay her \u2014 and if thanks comes, point it gently back to God."
+    }
+  ];
+
+  var ALL_DAYS = DAYS.concat(WEEK2_DAYS, WEEK3_DAYS);
 
   function localISO(){
     var now = new Date();
@@ -635,6 +743,7 @@
   }
   function renderGrid(){
     var q = byId("searchInput").value.trim().toLowerCase();
+    renderGridInto(WEEK3_DAYS, "archiveGrid3", q);
     renderGridInto(WEEK2_DAYS, "archiveGrid", q);
     renderGridInto(DAYS, "archiveGrid1", q);
   }
