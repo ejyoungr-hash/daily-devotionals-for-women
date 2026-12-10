@@ -224,7 +224,7 @@
   <nav class="menu" aria-label="Page menu">
     <span class="menu-label">Menu</span>
     <a href="#today" id="todayMenuLink">Today</a>
-    <a href="#week3" class="week-link">Weeks 1–3 — all twenty-one days</a>
+    <a href="#week4" class="week-link">Weeks 1–4 — all twenty-eight days</a>
     <a href="#other">Other sites</a>
   </nav>
 </div>
@@ -233,7 +233,7 @@
   <header class="top">
     <div class="dateline">
       <span id="todayDateline">Sunday, November 22, 2026</span><span class="dot" aria-hidden="true"></span>
-      <span>Weeks 1–3 · November 22 – December 12, 2026</span>
+      <span>Weeks 1–4 · November 22 – December 19, 2026</span>
     </div>
     <h1>Daily Devotionals for Women</h1>
     <p class="lede">Today's reading up top, and every previous day kept in the archive below so you can return to any of them.</p>
@@ -245,6 +245,13 @@
     <p>About 10–15 minutes to read and reflect</p>
   </div>
   <article class="today-card" id="todayCard" aria-label="Today's devotional"></article>
+
+  <!-- WEEK 4 ARCHIVE -->
+  <div class="section-head anchor" id="week4">
+    <h2>Week 4 — all seven days</h2>
+    <p>December 13–19, 2026 · Tap any day to open it in the reader</p>
+  </div>
+  <div class="grid" id="archiveGrid4" aria-live="polite"></div>
 
   <!-- WEEK 3 ARCHIVE -->
   <div class="section-head anchor" id="week3">
@@ -376,7 +383,7 @@
 
   <footer>
     <p>Daily Devotionals for Women — daily readings for women in their faith, their families, and their everyday lives.</p>
-    <p>Week 3 · December 6–12, 2026</p>
+    <p>Week 4 · December 13–19, 2026</p>
   </footer>
 </div>
 
@@ -687,7 +694,108 @@
     }
   ];
 
-  var ALL_DAYS = DAYS.concat(WEEK2_DAYS, WEEK3_DAYS);
+  var WEEK4_DAYS = [
+    {
+      day: 22,
+      date: "Sunday, December 13, 2026",
+      iso: "2026-12-13",
+      shortDate: "Sun, Dec 13",
+      title: "Believing God's promise",
+      ref: "Luke 1:45",
+      verseKJV: "\u201cAnd blessed is she that believed: for there shall be a performance of those things which were told her from the Lord.\u201d",
+      verseESV: "\u201cAnd blessed is she who believed that there would be a fulfillment of what was spoken to her from the Lord.\u201d",
+      verseNLT: "\u201cYou are blessed because you believed that the Lord would do what he said.\u201d",
+      thought: "Elizabeth spoke these words to Mary, a young woman who had received an extraordinary promise from God. Mary did not yet see how it would all come to pass. She could not explain it, control it, or hurry it along. What she could do \u2014 and what she did \u2014 was believe that the Lord would do what He said. Her faith rested entirely on His word, and Elizabeth called that faith blessed.\n\nA woman often lives in that same in-between place. God has spoken through His word, but the fulfillment is not yet visible. The prayer is still unanswered, the situation still unresolved, and the waiting can make her wonder whether she heard Him rightly. This verse calls her blessed not when she sees the outcome, but when she believes in the middle of the waiting.\n\nBelieving God's promise is not pretending everything is easy. It is choosing to trust His character when she cannot yet trace His hand. He has never failed to keep His word, and He will not start with her. Today, she can rest in this: what God has spoken, God will fulfill. She may not know the timing or the way, but she knows the One who promised, and that knowledge is enough to steady her heart while she waits with hope.",
+      prayer: "Lord, help me believe your promises even before I see them fulfilled. When waiting makes me doubt, remind me that you always do what you say. Teach me to trust you in the in-between.",
+      action: "Choose one promise from Scripture that she is waiting on, write it down where she will see it today, and thank God in advance that He will fulfill what He has spoken."
+    },
+    {
+      day: 23,
+      date: "Monday, December 14, 2026",
+      iso: "2026-12-14",
+      shortDate: "Mon, Dec 14",
+      title: "A heart that ponders",
+      ref: "Luke 2:19",
+      verseKJV: "\u201cBut Mary kept all these things, and pondered them in her heart.\u201d",
+      verseESV: "\u201cBut Mary treasured up all these things, pondering them in her heart.\u201d",
+      verseNLT: "\u201cbut Mary kept all these things in her heart and thought about them often.\u201d",
+      thought: "The night Jesus was born was full of wonder \u2014 angels, shepherds, and a message too great to take in all at once. While others hurried to spread the news, Mary did something quieter. She kept all these things and pondered them in her heart. She treasured what God was doing and thought about it often. In the middle of an overwhelming night, she chose quiet reflection over hurry.\n\nA woman's days can move so fast that God's work passes by unnoticed. Answers to prayer, small kindnesses, moments of His nearness \u2014 they come and go while she rushes to the next thing. Mary shows her a different way: slow down, keep these things, and turn them over in her heart before God.\n\nPondering is not passive. It is how faith deepens. When she treasures what God has done, she builds a store of remembrance to draw on in harder seasons. The woman who ponders today will have something solid to hold when tomorrow is uncertain. What she treasures in quiet moments becomes strength she can return to again and again, reminding her that God has been faithful before and will be faithful still.",
+      prayer: "Lord, slow me down enough to treasure what you are doing. Help me keep your works in my heart and ponder them often, instead of rushing past them. Let remembering deepen my trust in you.",
+      action: "Take five quiet minutes today to recall one way God has worked in her life recently, write it down, and ponder it in her heart with thanks."
+    },
+    {
+      day: 24,
+      date: "Tuesday, December 15, 2026",
+      iso: "2026-12-15",
+      shortDate: "Tue, Dec 15",
+      title: "Fear not, I am with you",
+      ref: "Isaiah 41:10",
+      verseKJV: "\u201cFear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.\u201d",
+      verseESV: "\u201cfear not, for I am with you; be not dismayed, for I am your God; I will strengthen you, I will help you, I will uphold you with my righteous right hand.\u201d",
+      verseNLT: "\u201cDon't be afraid, for I am with you. Don't be discouraged, for I am your God. I will strengthen you and help you. I will hold you up with my victorious right hand.\u201d",
+      thought: "God does not simply tell her not to be afraid. He gives her reasons. Fear not \u2014 for I am with you. Be not dismayed \u2014 for I am your God. The command rests on His presence and His promise, not on her ability to feel brave. She is not facing anything alone, and she never has been. His presence goes with her into every room, every conversation, and every unknown she faces today.\n\nThen He adds three promises: I will strengthen you, I will help you, I will uphold you. Whatever she lacks today \u2014 strength for the task, help in the trouble, support when she feels she might fall \u2014 God Himself supplies it. His righteous right hand, the hand of His power, is the one holding her up.\n\nA woman may still feel fear rise, but feelings are not the final word. God's word is. She can answer fear with this verse, spoken slowly and believed deeply: He is with her, He is her God, and He will uphold her. She does not need to wait until she feels courageous to move forward; she can move forward because His hand is already holding her.",
+      prayer: "Lord, when fear and discouragement come, remind me that you are with me and that you are my God. Strengthen me, help me, and uphold me with your righteous right hand today.",
+      action: "When fear rises today, pause and say this verse aloud \u2014 \u201cFear not, for I am with you\u201d \u2014 then take the next step she has been putting off, trusting God to uphold her."
+    },
+    {
+      day: 25,
+      date: "Wednesday, December 16, 2026",
+      iso: "2026-12-16",
+      shortDate: "Wed, Dec 16",
+      title: "Rooted in love",
+      ref: "Ephesians 3:17",
+      verseKJV: "\u201cThat Christ may dwell in your hearts by faith; that ye, being rooted and grounded in love,\u201d",
+      verseESV: "\u201cso that Christ may dwell in your hearts through faith\u2014that you, being rooted and grounded in love,\u201d",
+      verseNLT: "\u201cThen Christ will make his home in your hearts as you trust in him. Your roots will grow down into God's love and keep you strong.\u201d",
+      thought: "Paul prays that Christ would make His home in her heart \u2014 not visit occasionally, but dwell there. And the picture he uses is a tree: rooted and grounded in love. Her roots grow down into God's love, and that is what keeps her strong when the winds of life blow. The deeper the roots, the steadier she stands in hard weather.\n\nA tree does not survive storms by its branches but by its roots. In the same way, a woman's stability does not come from circumstances going well. It comes from being deeply rooted in a love that does not change. When she is grounded in God's love, she is not easily uprooted by criticism, disappointment, or hardship.\n\nRoots grow in the hidden place, through daily trust. Every time she turns to Christ in faith, opens His word, or rests in His love instead of striving for approval, her roots go deeper. Today, she can let Him make His home in her heart \u2014 and grow strong from the inside out. A rooted woman can bend in the storm without breaking, because her life is anchored in a love that holds her securely through every season she faces.",
+      prayer: "Lord Jesus, make your home in my heart as I trust in you. Let my roots grow down deep into your love, so I stay strong and steady whatever comes my way.",
+      action: "Spend a few unhurried minutes today simply resting in God's love \u2014 reading this verse slowly and thanking Him for specific ways He has loved her \u2014 before rushing into her tasks."
+    },
+    {
+      day: 26,
+      date: "Thursday, December 17, 2026",
+      iso: "2026-12-17",
+      shortDate: "Thu, Dec 17",
+      title: "Be still, the Lord will fight for you",
+      ref: "Exodus 14:14",
+      verseKJV: "\u201cThe Lord shall fight for you, and ye shall hold your peace.\u201d",
+      verseESV: "\u201cThe Lord will fight for you, and you have only to be silent.\u201d",
+      verseNLT: "\u201cThe Lord himself will fight for you. Just stay calm.\u201d",
+      thought: "Israel stood trapped between Pharaoh's army and the Red Sea, with no way out that human eyes could see. Into that panic, Moses spoke a startling word: the Lord will fight for you, and you have only to be silent. Their part was not to strive harder. Their part was to be still and trust. God was about to make a way where there was no way at all.\n\nA woman knows the urge to fix everything herself \u2014 to rehearse the conversation, force the outcome, and carry battles that were never hers to carry. This verse invites her to lay that burden down. Some fights belong to God. Her stillness is not weakness; it is faith that He is able to do what she cannot.\n\nBeing still does not mean doing nothing forever. It means refusing to panic, holding her peace, and letting God move first. The same Lord who parted the sea still fights for His people. Today, she can be calm \u2014 not because the battle is small, but because her Defender is great. When she stops striving and trusts Him, she often discovers that God was already at work in ways she could not see while she was trying to carry it all herself.",
+      prayer: "Lord, I confess how quickly I try to fight my own battles. Teach me to be still and hold my peace, trusting that you yourself will fight for me. Calm my heart today.",
+      action: "Identify one battle she has been striving over, consciously hand it to God in prayer today, and resist the urge to force an outcome \u2014 choosing stillness and trust instead."
+    },
+    {
+      day: 27,
+      date: "Friday, December 18, 2026",
+      iso: "2026-12-18",
+      shortDate: "Fri, Dec 18",
+      title: "New mercies every morning",
+      ref: "Lamentations 3:22-23",
+      verseKJV: "\u201cIt is of the Lord's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\u201d",
+      verseESV: "\u201cThe steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness.\u201d",
+      verseNLT: "\u201cThe faithful love of the Lord never ends! His mercies never cease. Great is his faithfulness; his mercies begin afresh each morning.\u201d",
+      thought: "Jeremiah wrote these words in the middle of grief, not after it had passed. Everything around him looked ruined, yet he anchored his heart in a truth that ruin could not touch: the steadfast love of the Lord never ceases, and His mercies never come to an end. Even there, in the ashes, he found reason to hope and to worship.\n\nA woman may wake up carrying yesterday \u2014 yesterday's failure, yesterday's sorrow, yesterday's exhaustion \u2014 and wonder how she will face today. This verse meets her at the start of the day with fresh supply. God's mercies are new every morning. She does not have to live today on yesterday's strength.\n\nGreat is His faithfulness. Not great is her performance, her mood, or her circumstances \u2014 great is His faithfulness. Whatever today holds, she begins it with mercy that has just been renewed, from a God whose love never ends. That is enough to face the day. She does not need to borrow worry from tomorrow or carry shame from yesterday; today's mercy is sufficient for today, and tomorrow will bring mercy of its own.",
+      prayer: "Lord, thank you that your mercies are new this morning and your faithful love never ends. When I wake up weary or discouraged, remind me of your great faithfulness and carry me through today.",
+      action: "Begin today by thanking God out loud for one specific mercy she can already see this morning, and let that gratitude set the tone for the rest of her day."
+    },
+    {
+      day: 28,
+      date: "Saturday, December 19, 2026",
+      iso: "2026-12-19",
+      shortDate: "Sat, Dec 19",
+      title: "Abiding in Christ",
+      ref: "John 15:5",
+      verseKJV: "\u201cI am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.\u201d",
+      verseESV: "\u201cI am the vine; you are the branches. Whoever abides in me and I in him, he it is that bears much fruit, for apart from me you can do nothing.\u201d",
+      verseNLT: "\u201cYes, I am the vine; you are the branches. Those who remain in me, and I in them, will produce much fruit. For apart from me you can do nothing.\u201d",
+      thought: "Jesus pictures the Christian life as a branch joined to a vine. The branch does not strain to produce fruit on its own. It simply remains connected, drawing life from the vine, and fruit comes naturally. The life is in the vine; the branch simply stays connected and receives what it needs. So it is with her: abiding in Christ is the secret of a fruitful life.\n\nA woman can exhaust herself trying to be patient, loving, and faithful in her own strength, then wonder why she keeps running dry. Jesus is honest with her: apart from Him, she can do nothing. That is not meant to discourage her. It is meant to draw her back to the source of life itself.\n\nAbiding is daily and simple \u2014 staying close to Jesus through His word, prayer, and obedience, moment by moment. This week began with believing God's promise; it ends with remaining in Christ. Whatever next week holds, she does not face it in her own strength. She abides in Him, and He bears the fruit. Remaining close to Jesus is not one more duty to add to her list; it is the place where every other part of her life finds its strength, peace, and purpose.",
+      prayer: "Lord Jesus, you are the vine and I am the branch. Help me abide in you today instead of striving in my own strength. Let your life flow through me and bear fruit that lasts.",
+      action: "Set aside time today to abide \u2014 reading John 15 slowly and praying through it \u2014 and then carry that closeness to Christ into one ordinary task, trusting Him for the fruit."
+    }
+  ];
+
+  var ALL_DAYS = DAYS.concat(WEEK2_DAYS, WEEK3_DAYS, WEEK4_DAYS);
 
   function localISO(){
     var now = new Date();
@@ -743,6 +851,7 @@
   }
   function renderGrid(){
     var q = byId("searchInput").value.trim().toLowerCase();
+    renderGridInto(WEEK4_DAYS, "archiveGrid4", q);
     renderGridInto(WEEK3_DAYS, "archiveGrid3", q);
     renderGridInto(WEEK2_DAYS, "archiveGrid", q);
     renderGridInto(DAYS, "archiveGrid1", q);
