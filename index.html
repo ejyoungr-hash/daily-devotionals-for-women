@@ -235,7 +235,7 @@
   <nav class="menu" aria-label="Page menu">
     <span class="menu-label">Menu</span>
     <a href="#today" id="todayMenuLink">Today</a>
-    <a href="#week4" class="week-link">Weeks 1–4 — all twenty-eight days</a>
+    <a href="#week5" class="week-link">Weeks 1–5 — all thirty-five days</a>
     <a href="#other">Other sites</a>
   </nav>
 </div>
@@ -244,7 +244,7 @@
   <header class="top">
     <div class="dateline">
       <span id="todayDateline">Sunday, November 22, 2026</span><span class="dot" aria-hidden="true"></span>
-      <span>Weeks 1–4 · November 22 – December 19, 2026</span>
+      <span>Weeks 1–5 · November 22 – December 26, 2026</span>
     </div>
     <h1>Daily Devotionals for Women</h1>
     <p class="lede">Today's reading up top, and every previous day kept in the archive below so you can return to any of them.</p>
@@ -256,6 +256,13 @@
     <p>About 10–15 minutes to read and reflect</p>
   </div>
   <article class="today-card" id="todayCard" aria-label="Today's devotional"></article>
+
+  <!-- WEEK 5 ARCHIVE -->
+  <div class="section-head anchor" id="week5">
+    <h2>Week 5 — all seven days</h2>
+    <p>December 20–26, 2026 · Tap any day to open it in the reader</p>
+  </div>
+  <div class="grid" id="archiveGrid5" aria-live="polite"></div>
 
   <!-- WEEK 4 ARCHIVE -->
   <div class="section-head anchor" id="week4">
@@ -394,7 +401,7 @@
 
   <footer>
     <p>Daily Devotionals for Women — daily readings for women in their faith, their families, and their everyday lives.</p>
-    <p>Week 4 · December 13–19, 2026</p>
+    <p>Week 5 · December 20–26, 2026</p>
   </footer>
 </div>
 
@@ -806,7 +813,108 @@
     }
   ];
 
-  var ALL_DAYS = DAYS.concat(WEEK2_DAYS, WEEK3_DAYS, WEEK4_DAYS);
+  var WEEK5_DAYS = [
+    {
+      day: 29,
+      date: "Sunday, December 20, 2026",
+      iso: "2026-12-20",
+      shortDate: "Sun, Dec 20",
+      title: "Mary's song of praise",
+      ref: "Luke 1:46-47",
+      verseKJV: "“And Mary said, My soul doth magnify the Lord, And my spirit hath rejoiced in God my Saviour.”",
+      verseESV: "“And Mary said, ‘My soul magnifies the Lord, and my spirit rejoices in God my Savior,’”",
+      verseNLT: "“Mary responded, ‘Oh, how my soul praises the Lord. How my spirit rejoices in God my Savior!’”",
+      thought: "When Mary received the angel's astonishing news, her first response was a song. Her soul magnified the Lord — she made Him bigger in her own eyes than her questions, her fears, and her uncertain future. She did not yet know how her story would unfold, but she knew who her Savior was, and that was enough to sing about.\n\nA woman can magnify many things in her heart: a problem, a worry, a disappointment, until it looms larger than God Himself. Mary shows her another way. Praise does not deny the difficulty; it declares that God is greater than it. When she magnifies the Lord, her circumstances do not shrink, but they find their proper size beside Him.\n\nThis Christmas week, she can join Mary's song before she sees how everything turns out. Rejoicing in God her Savior is not something she must wait to feel; it is a choice she can make today, in the middle of the unknown, because the Savior has already come. Her soul can praise Him now, and her spirit can rejoice in Him today.",
+      prayer: "Lord, let my soul magnify you today. When worries grow large in my heart, remind me that you are greater. My spirit rejoices in you, my Savior.",
+      action: "Sing or speak a song of praise to God today — out loud, even quietly — and name one reason her soul can magnify Him this Christmas week."
+    },
+    {
+      day: 30,
+      date: "Monday, December 21, 2026",
+      iso: "2026-12-21",
+      shortDate: "Mon, Dec 21",
+      title: "The Lord has done great things",
+      ref: "Psalm 126:3",
+      verseKJV: "“The Lord hath done great things for us; whereof we are glad.”",
+      verseESV: "“The Lord has done great things for us; we are glad.”",
+      verseNLT: "“Yes, the Lord has done amazing things for us! What joy!”",
+      thought: "This psalm was sung by people who had come through a long season of sorrow and captivity and found God faithful on the other side. Looking back, they did not credit their own strength or luck. They said it plainly: the Lord has done great things for us. And the right response to that remembering was gladness.\n\nA woman's memory can be selective. She may remember every hard season in detail and let God's great things fade into the background. But when she stops and looks back honestly — prayers answered, provision given, strength supplied, mercy shown again and again — she will find the same testimony: the Lord has done great things for her too.\n\nRemembering is a discipline that produces joy. Today, in the middle of Christmas preparations, she can pause and recount what God has done, not only this year but across her life. Gladness grows where gratitude is practiced, and her heart will be steadier for whatever lies ahead when she remembers how faithfully He has carried her so far.",
+      prayer: "Lord, you have done great things for me, and I am glad. Forgive me for forgetting so quickly. Help me remember your faithfulness and rejoice in it today.",
+      action: "Write down three great things God has done for her — this year or across her life — and thank Him for each one by name today."
+    },
+    {
+      day: 31,
+      date: "Tuesday, December 22, 2026",
+      iso: "2026-12-22",
+      shortDate: "Tue, Dec 22",
+      title: "Joy comes in the morning",
+      ref: "Psalm 30:5",
+      verseKJV: "“For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.”",
+      verseESV: "“For his anger is but for a moment, and his favor is for a lifetime. Weeping may tarry for the night, but joy comes with the morning.”",
+      verseNLT: "“For his anger lasts only a moment, but his favor lasts a lifetime! Weeping may last through the night, but joy comes with the morning.”",
+      thought: "David does not pretend that weeping never comes. He says it may tarry for the night — it may stay longer than she wishes, through the dark hours when everything feels heavier. But he also says the night is not the end of the story. Joy comes with the morning. God's favor lasts a lifetime, far longer than any season of tears.\n\nA woman in a night season can feel as though the darkness will never lift. Grief, disappointment, or weariness may have settled in, and Christmas lights around her may only make the contrast sharper. This verse speaks gently into that place: her weeping has an expiration date, even if she cannot see it yet. Morning is coming because God is faithful.\n\nShe does not have to manufacture joy today. She can hold on to the promise that joy is on its way, carried by the same God whose favor rests on her life. The night will not have the final word. She can rest tonight trusting that He who promised the morning will surely bring it.",
+      prayer: "Lord, in the night seasons of my life, help me believe that joy comes with the morning. Your favor lasts a lifetime. Carry me through the dark hours and fill me with hope.",
+      action: "If she is in a hard season, write this verse where she will see it first thing tomorrow morning; if she is in a morning season, encourage another woman who is still in the night."
+    },
+    {
+      day: 32,
+      date: "Wednesday, December 23, 2026",
+      iso: "2026-12-23",
+      shortDate: "Wed, Dec 23",
+      title: "Called by name, you are Mine",
+      ref: "Isaiah 43:1",
+      verseKJV: "“But now thus saith the Lord that created thee, O Jacob, and he that formed thee, O Israel, Fear not: for I have redeemed thee, I have called thee by thy name; thou art mine.”",
+      verseESV: "“But now thus says the Lord, he who created you, O Jacob, he who formed you, O Israel: ‘Fear not, for I have redeemed you; I have called you by name, you are mine.’”",
+      verseNLT: "“But now, O Jacob, listen to the Lord who created you. O Israel, the one who formed you says, ‘Do not be afraid, for I have ransomed you. I have called you by name; you are mine.’”",
+      thought: "God speaks to His people with astonishing tenderness. He reminds them that He created and formed them, then He says the words every heart longs to hear: I have called you by name; you are Mine. She is not a number to God, not forgotten in a crowd. He knows her name, and she belongs to Him.\n\nA woman can feel unseen — in her home, her work, her church, even in her own family. She gives and serves and wonders whether anyone notices. This verse answers that ache at its root. Before anyone else sees her, God sees her. He redeemed her at great cost, called her by name, and claimed her as His own. Her worth is settled by His love, not by anyone's attention.\n\nBecause she is His, she need not fear. The God who formed her will keep her. Today, in the busyness before Christmas, she can let this truth settle deep: she is known, she is redeemed, she is His. That belonging is her security in every season.",
+      prayer: "Lord, thank you for calling me by name and claiming me as your own. When I feel unseen or afraid, remind me that I am redeemed and I belong to you.",
+      action: "Pause today and say this verse with her own name in it — \"I have called you by name; you are Mine\" — and thank God that she belongs to Him."
+    },
+    {
+      day: 33,
+      date: "Thursday, December 24, 2026",
+      iso: "2026-12-24",
+      shortDate: "Thu, Dec 24",
+      title: "Christmas Eve — Prince of Peace",
+      ref: "Isaiah 9:6",
+      verseKJV: "“For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.”",
+      verseESV: "“For to us a child is born, to us a son is given; and the government shall be upon his shoulder, and his name shall be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.”",
+      verseNLT: "“For a child is born to us, a son is given to us. The government will rest on his shoulders. And he will be called: Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.”",
+      thought: "Centuries before Bethlehem, Isaiah announced the child who would be born and the son who would be given. His names tell her who He is: Wonderful Counselor for her confusion, Mighty God for her weakness, Everlasting Father for her need of care, and Prince of Peace for her troubled heart. Christmas Eve is the night to remember that this promised child has come.\n\nA woman may come to this evening carrying more than gifts — anxiety about family, sorrow over who is missing, weariness from all the preparing. The Prince of Peace does not ask her to have everything perfect before He draws near. He came into a manger, into mess and noise, and He brings His peace into her real life just as it is.\n\nTonight, she can lay her burdens on the shoulders strong enough to carry the government of the world. The child in the manger is the Mighty God, and He is for her. Whatever tomorrow holds, she can rest this Christmas Eve in the peace of the Prince who came for her.",
+      prayer: "Lord Jesus, Prince of Peace, thank you for coming for me. Be my Wonderful Counselor and Mighty God tonight. Quiet my heart with your peace this Christmas Eve.",
+      action: "Before the day ends, take a few quiet minutes by the lights of the tree or a candle, read this verse slowly, and give the Prince of Peace one burden she has been carrying."
+    },
+    {
+      day: 34,
+      date: "Friday, December 25, 2026",
+      iso: "2026-12-25",
+      shortDate: "Fri, Dec 25",
+      title: "Christmas Day — Good news of great joy",
+      ref: "Luke 2:10-11",
+      verseKJV: "“And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”",
+      verseESV: "“And the angel said to them, ‘Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord.’”",
+      verseNLT: "“but the angel reassured them. ‘Don’t be afraid!’ he said. ‘I bring you good news that will bring great joy to all people. The Savior—yes, the Messiah, the Lord—has been born today in Bethlehem, the city of David!’”",
+      thought: "The first Christmas announcement was made to shepherds in a field, and it began with the words she so often needs to hear: Fear not. The angel brought good news of great joy, and it was for all the people — including her. Unto you, the angel said, is born a Savior. Christmas is personal. The Savior was born for her.\n\nA woman can let Christmas Day become only about what she must do for everyone else — the meal, the gifts, the gathering. But at the center of this day is a gift given to her. Before she gives anything, she receives: a Savior, Christ the Lord. Her joy today does not depend on everything going perfectly. It rests on who has come.\n\nToday, she can receive the good news afresh and let great joy have its place. The Savior has been born, God is with her, and she is among the people this joy was meant for. Merry Christmas — fear not, for Christ the Lord has come for her.",
+      prayer: "Lord, thank you for the good news of great joy. Thank you that a Savior was born for me. Fill my heart with joy today as I celebrate Jesus, Christ the Lord.",
+      action: "In the middle of today's celebrations, pause and thank God specifically that the Savior was born for her, and share one word of that joy with someone around her."
+    },
+    {
+      day: 35,
+      date: "Saturday, December 26, 2026",
+      iso: "2026-12-26",
+      shortDate: "Sat, Dec 26",
+      title: "Returning, glorifying God",
+      ref: "Luke 2:20",
+      verseKJV: "“And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.”",
+      verseESV: "“And the shepherds returned, glorifying and praising God for all they had heard and seen, as it had been told them.”",
+      verseNLT: "“The shepherds went back to their flocks, glorifying and praising God for all they had heard and seen. It was just as the angel had told them.”",
+      thought: "After the wonder of Bethlehem, the shepherds did something beautifully ordinary: they returned. They went back to their flocks, back to their work, back to everyday life — but they returned glorifying and praising God. The encounter with Jesus changed how they went back, even though where they went back to was the same.\n\nA woman knows this moment well. Christmas Day passes, the decorations begin to come down, and ordinary life resumes — the laundry, the work, the routines. She might wonder whether the wonder has to fade with the holiday. The shepherds show her it does not. She can return to her everyday life carrying praise with her.\n\nEverything God told them proved true, and that is her testimony too: it was just as He said. As this Christmas week closes, she can go back to her ordinary days glorifying God for all she has heard and seen. The same Savior she celebrated yesterday walks with her into tomorrow, and her everyday life becomes the place where His praise continues.",
+      prayer: "Lord, as I return to everyday life after Christmas, let me return glorifying and praising you. Thank you that everything you promised has proven true. Keep my heart full of praise.",
+      action: "As she returns to her normal routine today, deliberately praise God during one ordinary task, thanking Him for all she heard and saw this Christmas."
+    }
+  ];
+
+  var ALL_DAYS = DAYS.concat(WEEK2_DAYS, WEEK3_DAYS, WEEK4_DAYS, WEEK5_DAYS);
 
   function localISO(){
     var now = new Date();
@@ -907,6 +1015,7 @@
   }
   function renderGrid(){
     var q = byId("searchInput").value.trim().toLowerCase();
+    renderGridInto(WEEK5_DAYS, "archiveGrid5", q);
     renderGridInto(WEEK4_DAYS, "archiveGrid4", q);
     renderGridInto(WEEK3_DAYS, "archiveGrid3", q);
     renderGridInto(WEEK2_DAYS, "archiveGrid", q);
